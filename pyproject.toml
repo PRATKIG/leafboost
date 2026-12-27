@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "leafboost"
+version = "0.1.0"
+description = "Gradient boosted decision trees from scratch in NumPy: histograms, missing values, early stopping, explanations for each prediction and JSON models. Benchmarked against XGBoost and scikit-learn."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["gradient-boosting", "machine-learning", "decision-trees", "xgboost", "from-scratch", "numpy", "tabular-data", "classification", "regression", "python"]
+dependencies = ["numpy>=1.24"]
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/leafboost"
+
+[project.scripts]
+leafboost = "leafboost.cli:main"
+
+[tool.ruff]
+line-length = 125
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

@@ -1,0 +1,3 @@
+customer,plan,months,tickets,days_since_login,payment
+1,basic,2,4,31,card
+2,pro,26,0,1,invoice
